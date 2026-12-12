@@ -89,7 +89,7 @@ Além da graduação, concluí cursos de Informática Básica e Avançada e Lóg
 
 [![Sequência de contribuições](https://streak-stats.demolab.com?user=HigorCabralDev&theme=github-dark-blue&hide_border=true)](https://github.com/HigorCabralDev)
 
-[![Gráfico de atividade](https://github-readme-activity-graph.vercel.app/graph?username=HigorCabralDev&theme=github-compact&hide_border=true)](https://github.com/HigorCabralDev)
+[![Gráfico de atividade](https://gitshine.com/graph?username=HigorCabralDev&theme=github-compact&hide_border=true)](https://github.com/HigorCabralDev)
 
 </div>
 
@@ -108,6 +108,5 @@ Estou aberto a oportunidades de estágio, posições de entrada em TI e colabora
 
 **Aprendendo. Construindo. Evoluindo.**
 
-![Visualizações do perfil](https://komarev.com/ghpvc/?username=HigorCabralDev&style=flat-square&color=0969da&label=Visualiza%C3%A7%C3%B5es+do+perfil)
 
 </div>
