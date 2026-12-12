@@ -7,6 +7,7 @@
 Transformando o que aprendo em projetos reais, uma linha de código por vez.
 
 [![Portfólio no GitHub](https://img.shields.io/badge/Explorar%20meus%20projetos-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HigorCabralDev?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higor-cabral-571bb83b9/)
 ![Disponível para oportunidades](https://img.shields.io/badge/Dispon%C3%ADvel%20para%20est%C3%A1gio-238636?style=for-the-badge)
 
 </div>
@@ -93,14 +94,12 @@ Além da graduação, concluí cursos de Informática Básica e Avançada e Lóg
 
 </div>
 
-> As estatísticas refletem a atividade e o código detectado nos repositórios públicos, não o nível de domínio de cada linguagem.
-
 ## 🤝 Vamos nos conectar?
 
 Estou aberto a oportunidades de estágio, posições de entrada em TI e colaboração em projetos que me permitam aprender, contribuir e evoluir como desenvolvedor.
 
 [![GitHub](https://img.shields.io/badge/HigorCabralDev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HigorCabralDev)
-<!-- Adicione aqui seu link do LinkedIn profissional quando desejar. -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higor-cabral-571bb83b9/)
 
 ---
 
