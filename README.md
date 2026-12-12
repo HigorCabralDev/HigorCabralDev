@@ -18,7 +18,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na Estácio**, com foc
 Tenho experiência prática com projetos pessoais e acadêmicos utilizando HTML, CSS, JavaScript, Python e SQL. Minha experiência profissional com atendimento ao cliente também contribuiu para desenvolver minha comunicação e capacidade de resolver problemas.
 
 - 🎯 Busco minha primeira oportunidade profissional em tecnologia, especialmente em desenvolvimento de software.
-- 🌱 Atualmente aprofundando JavaScript, manipulação do DOM e integração com APIs; React faz parte da minha trilha de formação.
+- 🌱 Atualmente aprofundando JavaScript, manipulação do DOM e integração com APIs. Meus próximos passos são React e TypeScript, dando continuidade à minha formação Front-end.
 - 📍 Goiânia, Goiás — Brasil.
 
 ## 📂 Projetos em destaque
@@ -59,9 +59,12 @@ Tenho experiência prática com projetos pessoais e acadêmicos utilizando HTML,
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
-**Em formação**
+**Próximas tecnologias da minha trilha de estudos**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+Meu objetivo é evoluir para a construção de interfaces com componentes reutilizáveis e tipagem estática, aplicando esses conhecimentos em novos projetos.
 
 ## 🎓 Formação e conhecimentos acadêmicos
 
