@@ -2,19 +2,16 @@
 
 **Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Front-end em formação**
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na Estácio e apaixonado por tecnologia e programação. Atualmente, estou aprimorando meus conhecimentos em desenvolvimento web, lógica de programação e banco de dados por meio de cursos e projetos práticos.
-
-Busco minha primeira oportunidade na área de TI, onde possa aplicar meus conhecimentos, aprender com outros profissionais e contribuir para o desenvolvimento de soluções tecnológicas.
+Sou apaixonado por tecnologia e estou construindo minha carreira na área de desenvolvimento de software. Estudo ADS na Estácio e busco minha primeira oportunidade profissional em TI, colocando em prática meus conhecimentos por meio de projetos pessoais e acadêmicos.
 
 ## 🚀 Sobre mim
 
-- 🎓 Graduando em Análise e Desenvolvimento de Sistemas.
-- 💻 Desenvolvendo projetos com HTML, CSS e JavaScript.
-- 🐍 Conhecimentos básicos em Python e SQL.
-- 🛠️ Conhecimentos em montagem e manutenção de computadores.
-- 📚 Sempre buscando aprender novas tecnologias e boas práticas de programação.
-- 🎯 Em busca da primeira oportunidade profissional em tecnologia.
-- 📍 Goiânia – GO, Brasil.
+- 📍 Goiânia – GO, Brasil
+- 🎓 Graduando em Análise e Desenvolvimento de Sistemas
+- 💻 Foco em desenvolvimento Front-end
+- 📚 Estudando JavaScript, Python, SQL e desenvolvimento web
+- 🔧 Conhecimentos em montagem e manutenção de computadores
+- 🎯 Em busca da primeira oportunidade em tecnologia
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -26,36 +23,45 @@ Busco minha primeira oportunidade na área de TI, onde possa aplicar meus conhec
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+
+## 🎓 Conhecimentos acadêmicos
+
+| Área | Conhecimentos |
+|---|---|
+| Programação | Lógica, algoritmos, JavaScript, Python e fundamentos de POO |
+| Desenvolvimento web | HTML semântico, CSS, DOM, eventos, responsividade, APIs e JSON |
+| Banco de dados | SQL, CRUD, SQLite, PostgreSQL, chaves primárias e estrangeiras |
+| Engenharia de software | UML, requisitos, RAD e fundamentos de desenvolvimento |
+| Sistemas operacionais | Processos, escalonamento, multitarefa, Windows e fundamentos de Linux |
+| Infraestrutura | Fundamentos de redes, servidores, Active Directory, RAID e ITIL |
+| Interfaces | Fundamentos de IHC, UI/UX e interfaces gráficas com Tkinter |
 
 ## 📂 Projetos desenvolvidos
 
-| Projeto | Descrição | Tecnologias |
-| --- | --- | --- |
-| Gerador de QR Code | Geração de QR Codes a partir de textos e links utilizando uma API. | HTML, CSS e JavaScript |
-| Clone do Instagram | Interface de login e cadastro com responsividade e tema escuro. | HTML, CSS e JavaScript |
-| Newsletter | Página com alternância entre tema claro e escuro. | HTML, CSS e JavaScript |
-| hDC Host | Landing page de serviços de hospedagem. | HTML e CSS |
-| Blog Semântico | Blog utilizando estrutura semântica do HTML. | HTML e CSS |
-| Sabor Rápido | Protótipo de sistema de pedidos com interface gráfica. | Python e Tkinter |
-| LojaDB | Sistema de cadastro, consulta, atualização e exclusão de produtos (CRUD). | Python e PostgreSQL |
+| Projeto | Tecnologias |
+|---|---|
+| Gerador de QR Code | HTML, CSS, JavaScript e API |
+| Gerador de Tabuada | Desenvolvimento web |
+| Clone da interface do Instagram | HTML, CSS e JavaScript |
+| Newsletter com tema claro e escuro | HTML, CSS e JavaScript |
+| Blog semântico | HTML e CSS |
+| hDC Host | HTML e CSS |
+| Página Red Hot Chili Peppers | HTML e CSS |
+| Sabor Rápido | Python e Tkinter |
+| Sistema de produtos LojaDB | Python, PostgreSQL e CRUD |
 
-## 📚 Atualmente estudando
+## 📈 Minha evolução
 
-- JavaScript e manipulação do DOM.
-- Consumo de APIs e JSON.
-- Desenvolvimento web responsivo.
-- Lógica de programação e orientação a objetos.
-- Banco de dados relacionais e SQL.
-- Boas práticas de desenvolvimento e versionamento de código.
+Atualmente estou aprofundando meus conhecimentos em JavaScript, manipulação do DOM, integração com APIs e banco de dados. React faz parte da minha trilha de estudos.
 
-## 🎯 Próximos objetivos
+## 📊 Estatísticas do GitHub
 
-- Aprofundar meus conhecimentos em JavaScript.
-- Aprender React e desenvolver aplicações mais completas.
-- Ampliar meu portfólio com projetos que resolvam problemas reais.
-- Conquistar minha primeira oportunidade na área de tecnologia.
+<!-- STATS:START -->
+As estatísticas serão preenchidas automaticamente após a primeira execução do GitHub Actions.
+<!-- STATS:END -->
 
----
+## 🤝 Vamos nos conectar?
 
-💡 Acredito que cada projeto é uma oportunidade de aprender, evoluir e transformar conhecimento em prática.
+[![GitHub](https://img.shields.io/badge/GitHub-HigorCabralDev-181717?style=for-the-badge&logo=github)](https://github.com/HigorCabralDev)
+
+> Aprendendo, praticando e evoluindo a cada projeto.
